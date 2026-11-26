@@ -1,5 +1,5 @@
 from dataclasses import dataclass, field
-from datetime import datetime
+from datetime import datetime, timedelta
 
 @dataclass(frozen=True)
 class Interval:
@@ -14,3 +14,11 @@ class Interval:
 class Person:
     name: str
     busy: list[Interval] = field(default_factory=list)
+
+@dataclass(frozen=True)
+class Activity:
+    name: str
+    duration: timedelta
+    time_of_day: str
+    cost: float
+    outdoor: bool

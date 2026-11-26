@@ -1,0 +1,13 @@
+[
+  {"name": "Coffee catch-up", "hours": 1, "time_of_day": "any", "cost": 8, "outdoor": false},
+  {"name": "Brunch", "hours": 1.5, "time_of_day": "morning", "cost": 15, "outdoor": false},
+  {"name": "Lunch out", "hours": 1.5, "time_of_day": "afternoon", "cost": 15, "outdoor": false},
+  {"name": "Hike", "hours": 3, "time_of_day": "morning", "cost": 0, "outdoor": true},
+  {"name": "Park or beach day", "hours": 4, "time_of_day": "afternoon", "cost": 0, "outdoor": true},
+  {"name": "Arcade", "hours": 2, "time_of_day": "afternoon", "cost": 20, "outdoor": false},
+  {"name": "Bowling", "hours": 2, "time_of_day": "any", "cost": 20, "outdoor": false},
+  {"name": "Board games", "hours": 3, "time_of_day": "evening", "cost": 5, "outdoor": false},
+  {"name": "Movie", "hours": 2.5, "time_of_day": "evening", "cost": 15, "outdoor": false},
+  {"name": "Dinner out", "hours": 2, "time_of_day": "evening", "cost": 30, "outdoor": false},
+  {"name": "Day trip", "hours": 8, "time_of_day": "morning", "cost": 40, "outdoor": true}
+]
