@@ -23,9 +23,16 @@ def event_interval(event):
         end = start
     return Interval(start, end)
 
+def is_blocking(event):
+    if str(event.get("transp", "OPAQUE")).upper() == "TRANSPARENT":
+        return False
+    if str(event.get("status", "")).upper() == "CANCELLED":
+        return False
+    return True
+
 def load_person(name, path, window):
     with open(path, "rb") as f:
         cal = Calendar.from_ical(f.read())
     events = recurring_ical_events.of(cal).between(window.start, window.end)
-    busy = [event_interval(e) for e in events]
+    busy = [event_interval(e) for e in events if is_blocking(e)]
     return Person(name, [b for b in busy if b.end > b.start])
