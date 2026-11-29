@@ -8,6 +8,7 @@ PEOPLE = {
     "alex": lambda weekday, part: 0.15 if weekday < 5 and part == "morning" else 0.85,
     "sam": lambda weekday, part: 0.9 if part == "evening" else 0.3,
     "jordan": lambda weekday, part: 0.9 if weekday >= 5 else 0.4,
+    "taylor": lambda weekday, part: 0.05,
 }
 
 def main():
